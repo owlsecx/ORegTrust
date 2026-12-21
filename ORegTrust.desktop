@@ -1,0 +1,13 @@
+#!/usr/bin/env xdg-open
+
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=ORegTrust
+Comment=Container image trust & registry configuration auditor (policy.json, registries.conf, sigstore, containerd, CRI-O)
+Exec=ORegTrust
+Icon=/usr/share/icons/Owl.png
+Terminal=true
+Categories=OScan;
+Keywords=ORegTrust;owlsec;security;containers;podman;registry;sigstore;policy;containerd;crio;
+StartupNotify=true

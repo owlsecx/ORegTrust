@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oregtrust"
+version = "1.0"
+description = "Container image trust & registry auditor — read-only review of image-trust and registry configuration across Podman/Buildah/skopeo (policy.json, registries.conf, sigstore lookaside), containerd, CRI-O and Docker (daemon.json), plus storage.conf, containers.conf and auth files, with a 120-rule engine for signature enforcement, insecure registries, HTTP/IP endpoints, capabilities, sensitive mounts and exposed credentials, severity-graded CWE/ATT&CK findings, a grade, hardening templates and TXT/MD/JSON/CSV/SARIF export"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "GPL-3.0" }
+authors = [{ name = "khaled.s.haddad" }]
+keywords = ["containers", "podman", "docker", "containerd", "cri-o", "sigstore", "registry", "image-trust", "sarif", "owlsec"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Topic :: System :: Systems Administration",
+]
+
+[project.urls]
+Homepage = "https://owlsec.org"
+
+[project.scripts]
+ORegTrust = "oregtrust.entry_point:main"
+
+[tool.setuptools]
+packages = ["oregtrust"]
